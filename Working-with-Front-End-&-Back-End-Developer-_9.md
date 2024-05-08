@@ -8,15 +8,11 @@ _Change done in the Code moving to Frontend Branch created in git hub (File move
 
 _Change are applied index <h2> Testing</h2>  it can be seen in FrontEnd branch in git hub._
 
-
-
 New branch created as  Backend  using terminal. Git hub branch moved java files
 In VSCODE created java file.
 
 ![image](https://github.com/varghese25/Resume/assets/68038057/601ad4d4-b409-43b2-b387-03e9a8de10a0)
 ![image](https://github.com/varghese25/Resume/assets/68038057/7dff4344-5322-4b7d-866a-3617c8ff191e)
-
-
 
 _Pull request were **manager accept the code if it is without any issue.** From the Front End & Backed branch once is accepted by manger it will merge moved in Main Branch_
 
