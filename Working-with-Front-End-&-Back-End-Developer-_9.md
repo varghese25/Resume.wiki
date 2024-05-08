@@ -5,7 +5,7 @@ _Change done in the Code moving to Frontend Branch created in git hub (File move
 ![image](https://github.com/varghese25/Resume/assets/68038057/938d7eee-f8bc-43ee-be57-6638ffc65a99)
 ![image](https://github.com/varghese25/Resume/assets/68038057/23c681f7-5688-4642-bb68-f0c4e764d570)
 
-_Change are applied index <h2> Testing</h2>  it can be seen in FrontEnd branch in git hub._
+_`Change are applied index <h2> Testing</h2>  it can be seen in FrontEnd branch in git hub.`_
 
 New branch created as  Backend  using terminal. Github branch moved java files, In VSCODE created java file.
 
